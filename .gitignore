@@ -1,0 +1,25 @@
+# Jangan push file konfigurasi database
+db.php
+
+# Jangan push file log
+*.log
+log_api.php
+
+# Folder cache/temp
+/vendor/
+node_modules/
+*.cache
+*.tmp
+
+# File environment
+.env
+.env.local
+
+# File sistem editor / OS
+.DS_Store
+Thumbs.db
+
+# Backup file
+*.bak
+*.old
+
